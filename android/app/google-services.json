@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1022636398262",
+    "project_id": "photo-gallery-app-82566",
+    "storage_bucket": "photo-gallery-app-82566.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1022636398262:android:841cc98cbf97e1c6197817",
+        "android_client_info": {
+          "package_name": "com.example.photo_gallery_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAxmKdEZGSTHocwTMfsEQBlvFgks3M-DzM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
